@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 2 - Product Cards</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="category-container">
+      <button onclick="clearCategories()">Clear All Categories</button>
+      <div id="category-radio-buttons"></div>
+    </div>
+
+    <div id="right-section">
+      <div id="search">
+        <input id="search-input" type="text" placeholder="Search products..." />
+        <button id="search-btn">Search</button>
+        <button id="clear-btn">Clear</button>
+        <br /><br />
+
+        <button onclick="sortProducts('lowToHigh')">
+          Sort By Price Low To High
+        </button>
+        <button onclick="sortProducts('highToLow')">
+          Sort By Price High To Low
+        </button>
+        <button onclick="sortProducts('rating')">
+          Sort By Rating (High to Low)
+        </button>
+        <br /><br />
+      </div>
+
+      <div id="product-container"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
