@@ -61,7 +61,7 @@ function showImages(filterColor = "all") {
 
     thumbnails.onclick = () =>
       setMainImage(item, indexInGroup, sameColorGroup.length);
-    thumbContainer.appendChild(thumb);
+    thumbContainer.appendChild(thumbnails);
   });
 
   if (filterColor === "all") {
